@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/home/vio/dev/space-sim-cpp/build",
+  "command": "/usr/bin/c++  -I/home/vio/dev/space-sim-cpp/include -I/home/vio/dev/space-sim-cpp/lib/raylib -I/home/vio/dev/space-sim-cpp/lib/raylib-cpp -std=gnu++17 -o CMakeFiles/game.dir/src/main.cpp.o -c /home/vio/dev/space-sim-cpp/src/main.cpp",
+  "file": "/home/vio/dev/space-sim-cpp/src/main.cpp",
+  "output": "CMakeFiles/game.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/vio/dev/space-sim-cpp/build",
+  "command": "/usr/bin/c++  -I/home/vio/dev/space-sim-cpp/include -I/home/vio/dev/space-sim-cpp/lib/raylib -I/home/vio/dev/space-sim-cpp/lib/raylib-cpp -std=gnu++17 -o CMakeFiles/game.dir/src/core/app.cpp.o -c /home/vio/dev/space-sim-cpp/src/core/app.cpp",
+  "file": "/home/vio/dev/space-sim-cpp/src/core/app.cpp",
+  "output": "CMakeFiles/game.dir/src/core/app.cpp.o"
+}
+]
